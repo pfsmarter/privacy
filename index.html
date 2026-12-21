@@ -9,17 +9,19 @@
     h1,h2 { line-height: 1.25; }
     h1 { font-size: 1.9rem; margin-bottom: .4rem; }
     h2 { font-size: 1.2rem; margin-top: 1.6rem; }
+    h3 { font-size: 1.05rem; margin-top: 1.1rem; }
     code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .box { background:#f8fafc; border:1px solid #e5e7eb; padding:1rem; border-radius:12px; }
     .muted { color:#555; }
     a { color:#0b5fff; }
     ul { margin-top:.3rem }
+    .confirm { background:#fff7ed; border:1px dashed #f97316; padding:.1rem .4rem; border-radius:6px; }
   </style>
 </head>
 <body>
 <header>
   <h1>Privacy Policy – PFSmarter Apps</h1>
-  <p class="muted">Effective date: October 15, 2026</p>
+  <p class="muted">Effective date: December 21, 2026</p>
 </header>
 
 <section class="box">
@@ -29,22 +31,42 @@
 </section>
 
 <h2>Scope</h2>
-<p>This policy applies to all utilities developed by PFSmarter and distributed on the Apple App Store and on Google Play.</p>
+<p>This policy applies to all utilities and apps developed by PFSmarter and distributed on the Apple App Store and on Google Play, including Folio (PDF Reader).</p>
 
-<h2>Data We Collect</h2>
-<p><strong>We do not collect, store, sell, or share personal data.</strong> Our applications run locally on your device. Any data you input (e.g., calculator values) remains on your device and is not transmitted to us.</p>
+<h2>General Statement</h2>
+<p>Except as described in an app's own section below, our applications run locally on your device and do not collect, store, sell, or share personal data with us. Any data you enter (for example, calculator values) remains on your device and is not transmitted to us.</p>
 <ul>
-  <li><strong>Analytics/tracking:</strong> None.</li>
-  <li><strong>Crash reports:</strong> None are sent to us. If you have opted into Apple's diagnostic settings or Google Play's “usage and diagnostics” setting, those reports are governed by Apple's and Google's own privacy policies.</li>
+  <li><strong>Analytics/tracking:</strong> None, unless described in an app's section.</li>
+  <li><strong>Crash reports:</strong> None are sent to us. If you have opted into Apple's or Google Play's diagnostic settings, those reports are governed by their own privacy policies.</li>
   <li><strong>Accounts/sign-in:</strong> Not required.</li>
   <li><strong>Payments:</strong> All payments are handled by Apple (App Store) or by Google (Google Play Billing); we do not receive any of your payment card data.</li>
 </ul>
 
+<h2>Folio (PDF Reader)</h2>
+
+<h3>What stays on your device</h3>
+<p>Folio opens and stores your PDF files in the app's library on your device. Your documents, annotations, bookmarks and reading position are not uploaded to PFSmarter. PFSmarter does not operate a server that receives your files.</p>
+
+<h3>Optional services you connect</h3>
+<ul>
+  <li><strong>WebDAV connections:</strong> If you add a WebDAV server, Folio transfers the files you choose to that server, at the address you enter. PFSmarter does not receive those files or your server credentials. <span class="confirm">[CONFIRM: server credentials are stored in the iOS Keychain]</span></li>
+  <li><strong>Anthropic API key:</strong> If you add your own Anthropic API key, Folio sends the content you choose to process to Anthropic's API using that key. Anthropic's handling of that data is governed by Anthropic's terms. <span class="confirm">[CONFIRM: exactly what is sent (page text, page images, or the whole document) and when; whether the key is stored in the Keychain]</span></li>
+</ul>
+
+<h3>Purchases</h3>
+<p>Folio Lifetime is a one-time purchase. Payments are processed by Apple; PFSmarter does not receive your payment details. Restore Purchases works through your Apple ID. A free trial period of 7 days is available on each device; it is stored on that device.</p>
+
+<h3>Diagnostics</h3>
+<p>Folio keeps a diagnostic log on your device. It leaves your device only when you choose "Share Debug Log". Logs are never sent automatically.</p>
+
+<h3>Analytics and tracking</h3>
+<p>Folio includes no analytics or advertising SDKs and does not track you across other apps. <span class="confirm">[CONFIRM: no third-party SDKs are included in the release build]</span></p>
+
 <h2>Data Retention</h2>
-<p>Since we do not collect personal data, there is no server-side retention. Any values you save within the app stay on your device until you delete the application or reset its data.</p>
+<p>We do not receive personal data, so there is no server-side retention. Data you save in an app stays on your device until you delete the app or its data. Folio's files are removed only when you delete them in Folio or delete the app.</p>
 
 <h2>Third Parties</h2>
-<p>We do not integrate any third-party advertising or analytics SDKs. App distribution and purchases are provided by Apple and Google. Please refer to Apple’s and Google’s privacy policies for platform-level data.</p>
+<p>We do not integrate third-party advertising or analytics SDKs in our apps. Services you choose to connect (such as WebDAV servers or the Anthropic API) are governed by those providers' own policies. App distribution and purchases are provided by Apple and Google.</p>
 
 <h2>Open Source Licenses</h2>
 <p>Our applications may use third-party libraries and components under the following open-source licenses:</p>
@@ -77,9 +99,10 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 </pre>
+<p class="muted"><span class="confirm">[CONFIRM: this license is in a Folio build; remove the entry if not]</span></p>
 
 <h2>Your Rights</h2>
-<p>Because we do not process personal data, typical data subject requests (access, deletion, portability) do not apply. If you have any questions, please contact us at <span class="mono">pfsmarter@gmail.com</span>.</p>
+<p>Because we do not receive personal data, typical data subject requests (access, deletion, portability) generally do not apply to data kept on your device. For data sent to services you connected, contact that provider. Questions: <span class="mono">pfsmarter@gmail.com</span>.</p>
 
 <h2>Children</h2>
 <p>Our utilities are intended for general audiences and do not specifically target children. We do not knowingly collect personal data from children.</p>
@@ -88,7 +111,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 <p>We may update this policy to reflect product or legal changes. The "Effective date" above will be revised and the latest version will be posted at this URL.</p>
 
 <footer style="margin-top:3rem; font-size:.9rem" class="muted">
-  <p>© 2025 PFSmarter</p>
+  <p>© 2026 PFSmarter</p>
 </footer>
 </body>
 </html>
